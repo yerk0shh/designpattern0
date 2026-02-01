@@ -1,0 +1,20 @@
+package edu.narxoz.galactic.task;
+
+public class Result {
+
+    private boolean ok;
+    private String reason;
+
+    public Result(boolean ok, String reason) {
+        this.ok = ok;
+        this.reason = reason;
+    }
+
+    public boolean ok() {
+        return ok;
+    }
+
+    public String reason() {
+        return reason;
+    }
+}
